@@ -1,6 +1,6 @@
 # PromptingDemo
 
-Proyecto base para explorar técnicas de prompt engineering con un modelo de IA local mediante Ollama.
+Proyecto base en ASP.NET Core MVC para explorar técnicas de prompt engineering con un modelo de IA local mediante Ollama.
 
 ## Requisitos
 
@@ -34,21 +34,30 @@ Editar `src/PromptingDemo/appsettings.json`:
 dotnet run --project src/PromptingDemo
 ```
 
-Se mostrará un menú con las cuatro técnicas de prompting:
+Abrir en el navegador la URL que muestre la consola (por defecto `http://localhost:5197`).
+
+En la página principal seleccione una técnica de prompting, escriba una consulta y presione **Ejecutar**.
+
+## Técnicas disponibles
 
 1. Zero-shot
 2. Few-shot
 3. Chain-of-Thought
 4. Role Prompting
 
-Seleccione una opción, escriba una consulta y observe la respuesta del modelo.
-
 ## Estructura
 
 ```
 src/PromptingDemo/
-├── Program.cs                  Menú principal
-├── appsettings.json            Configuración
+├── Program.cs
+├── appsettings.json
+├── Controllers/
+│   └── HomeController.cs
+├── Models/
+│   └── PromptViewModel.cs
+├── Views/
+│   ├── Home/Index.cshtml
+│   └── Shared/_Layout.cshtml
 ├── Configuration/
 │   └── AppSettings.cs
 └── Techniques/
